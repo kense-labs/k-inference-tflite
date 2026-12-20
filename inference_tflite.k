@@ -1,7 +1,7 @@
 namespace inference_tflite;
 
 import std;
-import .internal.core;
+import .internal.inference_tflite_core;
 
 struct EdgeOutput {
     ok:        bool = false,
@@ -29,6 +29,6 @@ fn invoke_engine(x: const i64[:], w: const i64[:], bias: i64, shift: i64) -> Edg
         acc += x[i] * w[i];
     }
     let shifted = acc >> shift;
-    let clamped = core::clamp_i8(shifted);
+    let clamped = inference_tflite_core::clamp_i8(shifted);
     return EdgeOutput { ok: true, rc: 0, raw_acc: acc, q_out: clamped, saturated: clamped != shifted };
 }

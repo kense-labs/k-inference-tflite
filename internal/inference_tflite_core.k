@@ -1,4 +1,4 @@
-namespace core;
+namespace inference_tflite_core;
 
 import std;
 
