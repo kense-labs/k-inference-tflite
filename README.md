@@ -1,6 +1,6 @@
 # k-inference-tflite
 
-K1730 · 轻量端侧执行 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1730 · 轻量端侧执行 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 端侧轻量 INT8 量化推理内核，执行整型乘加右移并饱和截断至 [-128, 127]，严格校验输入区间与移位量。
 
@@ -11,7 +11,7 @@ K1730 · 轻量端侧执行 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import inference_tflite;`：
 
 ```sh
-k add kense-labs/k-inference-tflite --version "^0.1.0"
+k add kense-labs/k-inference-tflite --version "^0.1.1"
 k lock
 k audit
 ```
