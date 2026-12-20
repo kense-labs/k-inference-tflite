@@ -1,0 +1,8 @@
+{
+  "scope": "端侧轻量 INT8 量化推理内核，执行整型乘加右移并饱和截断至 [-128, 127]，严格校验输入区间与移位量。",
+  "domain": "移位参数、输入范围（INT8）与饱和边界共 24 组状态。",
+  "mutant": [
+    "    if shift < 0 || shift > 16 || x.len < 1 || w.len != x.len {",
+    "    if shift < 0 || shift >= 16 || x.len < 1 || w.len != x.len {"
+  ]
+}
