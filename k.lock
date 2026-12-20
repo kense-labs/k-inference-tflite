@@ -1,3 +1,3 @@
 KLOCK	1
-project	inference_tflite	.	0.1.1	15d433e576ac4e32df6a98c3ce883820002fd31b3c33c68b3eec3448b9b6c1b5
-checksum	bf0da2c9d0bfcb8948f1257a3f99a7594b3f659cc745dd8bbee26ba03c7263df
+project	inference_tflite	.	0.1.2	bccc008b87b344b46d47ca0e5cd3b0bcb9d0cced54beb50c5dcf29c6988898b1
+checksum	522748f1f9b72812f7f74da9895f9d8827e53197b6cbe5fa0709beec3d647c27

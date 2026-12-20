@@ -1,6 +1,6 @@
 package {
     name = "inference_tflite"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1730 K 轻量端侧执行 (科学计算与智能 / 模型推理)"
