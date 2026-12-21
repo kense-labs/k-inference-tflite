@@ -11,13 +11,13 @@ struct EdgeOutput {
     saturated: bool = false,
 }
 
-fn tflite_diagnostic(rc: i64) -> const u8[:] {
+inline fn tflite_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid shift (0..16) or tensor shape"; }
     return "input or weight outside INT8 [-128, 127]";
 }
 
-fn invoke_engine(x: const i64[:], w: const i64[:], bias: i64, shift: i64) -> EdgeOutput {
+inline fn invoke_engine(x: const i64[:], w: const i64[:], bias: i64, shift: i64) -> EdgeOutput {
     if shift < 0 || shift > 16 || x.len < 1 || w.len != x.len {
         return EdgeOutput { ok: false, rc: 1, .. };
     }
